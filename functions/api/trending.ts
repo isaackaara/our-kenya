@@ -36,6 +36,9 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
   const cached = await cache.match(cacheKey)
   if (cached) return cached
 
+  // The + in GROUP BY +slug is load-bearing. Without it SQLite groups by walking
+  // idx_pageviews_slug, which reads every row ever recorded. With it, the query
+  // seeks into idx_pageviews_created (migration 0005) and reads 7 days only.
   const result = await env.LISTENS_DB.prepare(
     `SELECT slug, COUNT(*) as views, COUNT(DISTINCT listener_id) as unique_views
      FROM pageviews
@@ -45,7 +48,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
        AND slug NOT LIKE 'explore/%'
        AND slug NOT LIKE 'Trails/%'
        AND slug NOT LIKE 'tags/%'
-     GROUP BY slug
+     GROUP BY +slug
      ORDER BY views DESC
      LIMIT 10`,
   ).all()
