@@ -16,9 +16,9 @@ The camp was located in the Mount Kenya region, a landscape of high altitude, fo
 
 Camp 354 became famous for an unusual incident. Three Italian prisoners, Felice Benuzzi, Giovanni Balletto, and Vincenzo Barsotti, escaped from the camp with the intention (rather than a permanent escape) of climbing Mount Kenya. Benuzzi, in particular, was a skilled mountaineer and adventurer.
 
-The three scaled Mount Kenya, reaching the peak (despite harsh conditions and minimal equipment), then returned to the camp. Upon return, they surrendered voluntarily to the camp commandant. The incident was unusual: an escape for the purpose of adventure and personal achievement rather than escape to freedom. The commandant was apparently impressed and lenient, and the three were not severely punished.
+Benuzzi and Balletto tried for Batian, the highest summit, but a snowstorm turned them back. On 6 February 1943 they reached Point Lenana, the mountain's third highest peak, and planted an Italian flag. Barsotti was ill and stayed at their base camp. All three then returned to the camp. Upon return, they surrendered voluntarily to the camp commandant. The incident was unusual: an escape for the purpose of adventure and personal achievement rather than escape to freedom. The commandant was apparently impressed and lenient, and the three were not severely punished.
 
-Benuzzi later wrote an account of the climb, "The Ascent of Mount Kenya," which was published and became a notable work of war literature. The story exemplified human resilience and the pursuit of meaning even within confinement.
+Benuzzi later wrote an account of the climb, "No Picnic on Mount Kenya" ("Fuga sul Kenya" in Italian), which became a notable work of war literature. The story exemplified human resilience and the pursuit of meaning even within confinement.
 
 ## The Italian Chapel at Nanyuki
 

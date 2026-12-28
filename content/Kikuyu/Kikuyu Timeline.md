@@ -57,8 +57,8 @@ Kenyatta leaves Githunguri and emerges as president of the newly-formed Kenya Af
 ### 1952
 The British close Githunguri Teachers College during the State of Emergency.
 
-### April 1952
-The British declare a State of Emergency in Kenya in response to the Mau Mau insurgency. The Emergency lasts 12 years.
+### 20 October 1952
+The British declare a State of Emergency in Kenya in response to the Mau Mau insurgency. It lasts until 1960.
 
 ### 1952-1960
 The Mau Mau Uprising dominates Kikuyu history. Kikuyu fighters (the Kenya Land and Freedom Army, or KLFA) wage armed resistance against British colonial rule. The uprising involves guerrilla warfare, mass detention, forced villagization, and brutal counterinsurgency. Estimates suggest 10,000-30,000 Kikuyu deaths, with many more detained or displaced.
@@ -82,7 +82,7 @@ Kenyatta's presidency (1964-1978) establishes independent Kenya's early politica
 ## The Moi Era
 
 ### 1978
-Jomo Kenyatta dies on August 31. Daniel arap Moi, a Kalenjin from the Rift Valley, succeeds him as president.
+Jomo Kenyatta dies on August 22. Daniel arap Moi, a Kalenjin from the Rift Valley, succeeds him as president.
 
 ### 1978-2002
 Daniel arap Moi's 24-year presidency reshapes Kenya's political economy. Initially, Moi consolidates power by coopting Kikuyu elites and building a broader coalition. Over time, Moi marginalizes Kikuyu political and military leadership, though Kikuyu retain significant economic influence.
