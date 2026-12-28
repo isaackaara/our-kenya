@@ -15,7 +15,6 @@ export const sharedPageComponents: SharedLayout = {
     Component.DailyThemeGrid(),
     Component.SurpriseMe(),
     Component.DailyNote(),
-    Component.TrendingNotes(),
     Component.HiddenGem(),
     Component.NewThisWeek(),
     Component.TrailScores(),
@@ -120,7 +119,6 @@ export const defaultContentPageLayout: PageLayout = {
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
     Component.KeepReading(),
-    Component.TrendingNotes(),
     Component.TrailNav({ position: "bottom" }),
   ],
 }

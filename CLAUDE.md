@@ -116,7 +116,7 @@ Requires the dev server running. Pass `--url http://localhost:8788` to match the
 | `quartz/components/PageviewTracker.tsx` | Fires pageview tracking on every SPA navigation via `/api/pageview`. Also saves visited slugs to `localStorage` for ExploreProgress |
 | `quartz/components/StatsDashboard.tsx` | Public analytics dashboard at `/stats`. Fetches from `/api/stats` |
 | `quartz/components/KeepReading.tsx` | Server-rendered end-of-note recommendations. Shows 3 notes: 2 same-topic (co-citation), 1 wild card. Skips homepage, STORY-TRAILS, explore/*, Trails/*, folder indexes |
-| `quartz/components/TrendingNotes.tsx` | "Trending This Week" — top 10 most-viewed notes. Homepage full list + right sidebar compact list on note pages. Fetches `/api/trending` |
+| `quartz/components/TrendingNotes.tsx` | "Trending This Week". Switched off Dec 2026: not in `quartz.layout.ts`, no container in `content/index.md` |
 | `quartz/components/RandomNoteFAB.tsx` | "Surprise me" floating pill button on every page. Navigates to random note with wonder >= 7 from `scores.json` |
 | `quartz/components/HiddenGem.tsx` | "Hidden Gem" daily spotlight on homepage. Cross-refs `/api/cold-notes` with `scores.json` (wonder >= 8, <5 views). Deterministic daily pick |
 | `quartz/components/NewThisWeek.tsx` | Server-rendered list of 5 most recently created notes (last 14 days). Homepage only |
@@ -125,7 +125,7 @@ Requires the dev server running. Pass `--url http://localhost:8788` to match the
 | `functions/api/tts.ts` | Cloudflare Pages Function: proxies text to OpenAI TTS API (`tts-1`, voice `nova`), caches at edge for 30 days, rate limits 20/hr/IP |
 | `functions/api/pageview.ts` | Cloudflare Pages Function: logs pageviews to D1. Accepts optional `referrer_slug` for navigation tracking |
 | `functions/api/stats.ts` | Cloudflare Pages Function: returns aggregate analytics (totals, daily trends, leaderboards). Filters out non-note pages (stats, STORY-TRAILS, games, etc.) |
-| `functions/api/trending.ts` | Cloudflare Pages Function: top 10 most-viewed content notes from past 7 days. Excludes non-note pages. Cached 5 min |
+| `functions/api/trending.ts` | Cloudflare Pages Function: always returns an empty list. Trending is switched off to stay inside the free D1 read limit |
 | `functions/api/cold-notes.ts` | Cloudflare Pages Function: slugs with <5 pageviews. For Hidden Gem feature. Cached 1 hour |
 | `functions/api/event.ts` | Cloudflare Pages Function: `POST /api/event` logs feature interaction events (surprise_click, search, trail_advance, etc.) |
 | `functions/api/analytics.ts` | Cloudflare Pages Function: `GET /api/analytics` returns KPI data. Protected by `ANALYTICS_KEY` query param/header |
@@ -262,7 +262,7 @@ Lightweight privacy-respecting analytics using **Cloudflare D1** (serverless SQL
 
 ### API endpoints
 - `GET /api/stats` — aggregate totals, daily trends (30 days), top 20 leaderboards (content notes only), recent listens. Cached 5 min.
-- `GET /api/trending` — top 10 most-viewed content notes from past 7 days. Cached 5 min.
+- `GET /api/trending`: always returns an empty list, no D1 query (Trending switched off Dec 2026).
 - `GET /api/cold-notes` — up to 100 slugs with <5 views. Cached 1 hour.
 - `POST /api/event` — logs feature interaction events. Body: `{ event_type, slug?, meta? }`
 - `GET /api/analytics?key=KEY` — full KPI data (engagement, content, feature metrics). Auth-protected.
@@ -311,7 +311,6 @@ Six features designed to spread readership beyond the ~308 most-viewed notes:
 - `#ok-surprise-wrap` — Surprise Me button
 - `#ok-daily-note` — Today in Kenya's History
 - `#ok-hidden-gem` — Hidden Gem spotlight
-- `#ok-trending` — Trending This Week
 - `#ok-hero-graph-root` — D3 hero graph
 - `#ok-theme-grid` — Theme grid (populated by DailyThemeGrid)
 - `#ok-knowledge-graphs` — Knowledge graphs
